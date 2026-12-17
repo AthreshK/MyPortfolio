@@ -4,16 +4,16 @@
   "description": "Personal web portfolio of athresh kiran",
   "main": "index.js",
   "scripts": {
-    "sass": "node-sass -w scss/ -o dist/css/ --recursive",
-    "deploy": "gh-pages -d dist"
+    "sass": "sass --watch scss:dist/css",
+    "deploy": "gh-pages -d dist",
+    "build": "sass scss:dist/css"
   },
   "author": "Athresh Kiran",
   "license": "ISC",
   "homepage": "https://AthreshK.github.io/MyPortfolio",
   "dependencies": {
-    "gh-pages": "^2.2.0",
-    "i": "^0.3.6",
-    "node-sass": "^4.14.1"
+    "gh-pages": "^6.3.0",
+    "sass": "^1.77.8"
   },
   "repository": {
     "type": "git",
